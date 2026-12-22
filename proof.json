@@ -1,0 +1,52 @@
+{
+  "network": "Stellar testnet",
+  "generatedAt": "2026-12-22T22:18:08.238Z",
+  "accounts": {
+    "fan": "GD7QZ3U3IO7MJE7EY5Y64TO57PKWG2QSAV5EBBT5XJR5YWPYPQXNLU5B",
+    "creator": "GDOBVWCSETPTVD7LIU2TSXL5Z7MFGUMWBLU6RTCVZR5BX2XMADMHBK3M",
+    "platform": "GDVXHTWRE3FEQD6CLTXDO6CRLPZK6SE2XWKOA2JSTKMZM5T4MEGODZQL",
+    "collaborator": "GCPO3MSBX3OD2JQRY3BZJCQO76RINZSFS7IPWAH6Z7TPMS7SGPLB5QWH"
+  },
+  "accountExplorerUrls": {
+    "fan": "https://stellar.expert/explorer/testnet/account/GD7QZ3U3IO7MJE7EY5Y64TO57PKWG2QSAV5EBBT5XJR5YWPYPQXNLU5B",
+    "creator": "https://stellar.expert/explorer/testnet/account/GDOBVWCSETPTVD7LIU2TSXL5Z7MFGUMWBLU6RTCVZR5BX2XMADMHBK3M",
+    "platform": "https://stellar.expert/explorer/testnet/account/GDVXHTWRE3FEQD6CLTXDO6CRLPZK6SE2XWKOA2JSTKMZM5T4MEGODZQL",
+    "collaborator": "https://stellar.expert/explorer/testnet/account/GCPO3MSBX3OD2JQRY3BZJCQO76RINZSFS7IPWAH6Z7TPMS7SGPLB5QWH"
+  },
+  "tip": {
+    "hash": "a6b9bc3863c5c309fd9b99b0c19465db3544e29be10c26b85f284087d7507aae",
+    "ledger": 6390846,
+    "explorerUrl": "https://stellar.expert/explorer/testnet/tx/a6b9bc3863c5c309fd9b99b0c19465db3544e29be10c26b85f284087d7507aae",
+    "totalXlm": "10",
+    "parts": [
+      {
+        "label": "Creator",
+        "address": "GDOBVWCSETPTVD7LIU2TSXL5Z7MFGUMWBLU6RTCVZR5BX2XMADMHBK3M",
+        "bps": 8000,
+        "xlm": "8"
+      },
+      {
+        "label": "Platform",
+        "address": "GDVXHTWRE3FEQD6CLTXDO6CRLPZK6SE2XWKOA2JSTKMZM5T4MEGODZQL",
+        "bps": 1000,
+        "xlm": "1"
+      },
+      {
+        "label": "Collaborator",
+        "address": "GCPO3MSBX3OD2JQRY3BZJCQO76RINZSFS7IPWAH6Z7TPMS7SGPLB5QWH",
+        "bps": 1000,
+        "xlm": "1"
+      }
+    ]
+  },
+  "balancesBefore": {
+    "creator": "10000.0000000",
+    "platform": "10000.0000000",
+    "collaborator": "10000.0000000"
+  },
+  "balancesAfter": {
+    "creator": "10008.0000000",
+    "platform": "10001.0000000",
+    "collaborator": "10001.0000000"
+  }
+}

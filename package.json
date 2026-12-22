@@ -1,0 +1,21 @@
+{
+  "name": "tipsplit-stellar",
+  "version": "1.0.0",
+  "description": "One Stellar transaction that splits a fan tip between creator, platform and collaborators",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js",
+    "demo": "node scripts/demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
