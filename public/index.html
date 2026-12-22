@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TipSplit — one tip, every creator paid (Stellar testnet)</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main>
+  <h1>TipSplit</h1>
+  <p class="tag">A fan tips once. The creator, the platform and collaborators
+  are paid in <strong>one Stellar transaction</strong> — atomic, transparent,
+  no payout spreadsheet, no waiting for a monthly check.</p>
+  <p class="badge">Stellar testnet demo · Friendbot-funded · no real money</p>
+
+  <section>
+    <h2>1. Create demo accounts</h2>
+    <button id="setup">Create demo accounts</button>
+    <div id="accounts"></div>
+  </section>
+
+  <section>
+    <h2>2. Send a split tip</h2>
+    <label>Tip amount (test XLM)
+      <input id="amount" type="number" value="10" min="0.0000001" step="any" />
+    </label>
+    <div class="sliders">
+      <label>Creator <span id="creatorVal">80%</span>
+        <input id="creator" type="range" min="0" max="100" value="80" /></label>
+      <label>Platform <span id="platformVal">10%</span>
+        <input id="platform" type="range" min="0" max="100" value="10" /></label>
+      <label>Collaborator <span id="collaboratorVal">10%</span>
+        <input id="collaborator" type="range" min="0" max="100" value="10" /></label>
+    </div>
+    <p id="splitTotal"></p>
+    <button id="tip" disabled>Send split tip</button>
+  </section>
+
+  <section id="receiptSection" hidden>
+    <h2>3. Receipt</h2>
+    <div id="receipt"></div>
+  </section>
+  <p id="error" role="alert"></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
